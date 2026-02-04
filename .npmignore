@@ -1,0 +1,29 @@
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+*.test.js
+test/
+examples/
+.eslintrc*
+.prettierrc*
+
+# Documentation that doesn't need to be in the package
+CONTRIBUTING.md
+CODE_OF_CONDUCT.md
+
+# Source control
+.gitignore
+.gitattributes
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+.circleci/
+.github/
+
+# Misc
+*.md
+!README.md
+!LICENSE.md

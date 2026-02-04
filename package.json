@@ -1,0 +1,58 @@
+{
+  "name": "@filozone/foc-devnet-info",
+  "version": "1.0.0",
+  "description": "Library for reading and validating foc-devnet configuration exports",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node test/basic.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "foc",
+    "devnet",
+    "filecoin",
+    "synapse",
+    "blockchain",
+    "configuration",
+    "viem"
+  ],
+  "author": "FilOzone",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FilOzone/foc-devnet-info.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FilOzone/foc-devnet-info/issues"
+  },
+  "homepage": "https://github.com/FilOzone/foc-devnet-info#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "viem": "^2.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./schema": {
+      "import": "./dist/schema.js",
+      "types": "./dist/schema.d.ts"
+    }
+  }
+}
