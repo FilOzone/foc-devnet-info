@@ -1,3 +1,9 @@
+# ⚠️ This repository has been archived
+
+**`foc-devnet-info` has been moved into [Synapse SDK](https://github.com/FilOzone/synapse-sdk).**
+
+See [FilOzone/synapse-sdk#600](https://github.com/FilOzone/synapse-sdk/pull/600) for details.
+
 # foc-devnet-info
 
 Load and use your foc-devnet configuration in your dApps. This library reads the `devnet-info.json` file and provides everything you need to connect to your local Filecoin network.
